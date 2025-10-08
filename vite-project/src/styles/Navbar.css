@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap");
+
+.navbar {
+  width: 100%;
+  background-color: var(--sage);
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centra el nombre */
+  position: relative;
+  padding: 14px 0;
+  box-shadow: var(--shadow-light);
+}
+
+/* Marca en el centro */
+.brand-name {
+  font-family: "Comfortaa", sans-serif;
+  color: var(--lemon-chiffon);
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* Icono de candado (posición absoluta a la derecha) */
+.navbar-right {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lock-icon {
+  color: var(--lemon-chiffon);
+  cursor: pointer;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.lock-icon:hover {
+  color: var(--white);
+  transform: scale(1.15);
+}

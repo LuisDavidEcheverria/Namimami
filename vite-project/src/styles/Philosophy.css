@@ -1,0 +1,36 @@
+.philosophy {
+  padding: 100px 20px;
+  background-color: var(--background); /* blanco */
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.philosophy-content {
+  max-width: 700px;
+}
+
+.philosophy-content h2 {
+  font-family: var(--font-script);
+  font-size: 2.8rem;
+  color: var(--amethyst);
+  margin-bottom: 30px;
+}
+
+.philosophy-content p {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  color: var(--text-color);
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .philosophy-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .philosophy-content p {
+    font-size: 1rem;
+  }
+}

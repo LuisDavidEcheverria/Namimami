@@ -1,0 +1,17 @@
+.footer {
+  background-color: var(--sage);
+  color: var(--white);
+  text-align: center;
+  padding: 30px 20px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.footer .icon {
+  width: 16px;
+  height: 16px;
+  color: var(--tiffany-blue);
+  vertical-align: middle;
+  margin: 0 4px;
+}
